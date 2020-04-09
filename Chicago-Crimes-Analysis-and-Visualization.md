@@ -23,7 +23,7 @@
     </tr>
     <tr>
         <td>Udaya Byredy</td>
-        <td></td>
+        <td>ubx35@mail.umkc.edu</td>
         <td>04</td>
         <td>25</td>
         <td>Bargraph Visualization, Documentation</td>
