@@ -79,4 +79,7 @@ Than we have extracted the evaluation results of the model.
 * Whereas for MLP classifier(Neural Network model) the accuracy is improved to 76.67% but the execution speed had be dropped to a drastic level.
 * Finally ensemble model, even though it had less execution speed it combines the features of all the earlier models to improve the accuracy.
 
+## Remaining Tasks for final submission:
+_Static Front end that consists of our results._
+
 **_Jupyter notebook had been used to execute the source code._**
